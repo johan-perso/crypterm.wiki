@@ -2,7 +2,7 @@ Crypterm contient plusieurs méthodes permettant de chiffrer / déchiffrer un te
 
 ## classic | aes-256-gcm-ct
 
-La méthode de chiffrement classique de Crypterm, Basé sur l'aes-256-gcm, Chiffre du texte grâce à [cryptr](https://github.com/MauriceButler/cryptr) puis le modifie pour donner un résultat compréhensible par Crypterm mais non compréhensible par un déchiffreur classique, Cette méthode demande une clé de déchiffrement en plus du texte chiffré.
+La méthode de chiffrement classique de Crypterm, Basé sur l'aes-256-gcm, Chiffre du texte grâce à [cryptr](https://github.com/MauriceButler/cryptr) puis le modifie pour donner un résultat compréhensible par Crypterm mais non compréhensible par un déchiffreur classique, Cette méthode demande aussi une clé de chiffrage.
 
 ## classic-kad | aes-256-gcm-ctkad
 
