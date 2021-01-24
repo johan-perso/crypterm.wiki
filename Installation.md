@@ -7,5 +7,5 @@ Installez Node.js depuis le site de [nodejs](https://nodejs.org/) ou un autre en
 ## Installation rapide (Compatible avec la plupart des distributions Linux et MacOS. Testé : Crostini (ChromeOS), Android (Termux).)
 Installez nodejs ([Linux](https://linuxconfig.org/how-to-install-node-js-on-linux) / [Termux (Android)](https://wiki.termux.com/index.php?title=Node.js) / [Autres](https://nodejs.org/fr/download/)) puis faites cette commande dans un terminal
 ```
-sudo curl -curl -s -L https://raw.githubusercontent.com/johan-perso/twitterminal/main/installer.txt | bash
+sudo curl -curl -s -L https://raw.githubusercontent.com/johan-perso/crypterm/main/installer.txt | bash
 ```
