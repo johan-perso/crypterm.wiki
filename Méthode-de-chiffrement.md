@@ -10,7 +10,7 @@ Une autre méthode de chiffrement dans Crypterm, basé sur la méthode classic, 
 
 ## aio | aes-256-gcm-aio
 
-Génère une clé, Chiffre le texte avec cette clé, Rajoute la clé dans le texte chiffré. Simple, efficace, tout en haut (On peut remarquer quel texte sont chiffré avec aio grâce à son début, exemple avec :
+Génère une clé, Chiffre le texte avec cette clé, Rajoute la clé dans le texte chiffré. Simple, efficace, tout en un. Tout les textes chiffré avec cette méthode commence par "ChiffrerAvecCrypterm". On peut également remarquer la clé grâce à son début, exemple avec :
 ```
 ChiffrerAvecCrypterm42851043917~~~?;²}#§;_²{9{@{}!]({?|!?§;?9²[?#;}9_]([)?#9_99!![)²[9_(9(§@²{[#[?#!²²]};}²)@§9}|9]!@!]}};{@]@9{@?};?§;_9;_)§[};]{([[9){_(!}(9§§@?@{²(!;[!²][9?²([!)]?#[|#§@?!!}?!]|{_[9{_9}]{#;?]@}](}#;}§_[|#|_(²]]#9|)|})[())?_;_}9|(99@§!{²){|²9?_
 ```
