@@ -14,7 +14,7 @@ Pareil que la méthode classic / aes-256-gcm-ct sauf que cette fois-ci, Crypterm
 
 ## aio | aes-256-gcm-aio
 
-Surement l'une des meilleurs méthode que Crypterm possède : Crypterm demande juste un texte et le chiffre avec une clé entre 10000000000 et 99999999999. La clé est rajoutée au début du texte chiffré pour pouvoir le déchiffrer sans avoir besoin d'entrer une clé. Crypterm utilise encore une fois le module [cryptr](https://github.com/MauriceButler/cryptr) pour chiffrer en aes-256-gcm puis modifie plus que légèrement le texte afin d'en faire un incompressible par d'autre méthode de chiffrement.
+Surement l'une des meilleurs méthode que Crypterm possède : Crypterm demande juste un texte. Un chiffre généré au hasard entre 10000000000 et 99999999999 sera utilisé comme clé de chiffrement. La clé est rajoutée au début du texte chiffré pour pouvoir le déchiffrer sans avoir besoin d'entrer une clé. Crypterm utilise encore une fois le module [cryptr](https://github.com/MauriceButler/cryptr) pour chiffrer en aes-256-gcm puis modifie plus que légèrement le texte afin d'en faire un incompressible par d'autre méthode de chiffrement.
 
 ## Binaire
 
