@@ -1,4 +1,4 @@
-Crypterm est une "application" permettant de chiffrer / déchiffrer du texte avec plusieurs [méthodes de chiffrement](https://github.com/johan-perso/crypterm/wiki/M%C3%A9thode-de-chiffrement) sans interface graphique via un terminal.
+Crypterm est une "application" permettant de chiffrer / déchiffrer du texte avec plusieurs [méthodes de chiffrement](https://github.com/johan-perso/crypterm/wiki/M%C3%A9thode-de-chiffrement) via un terminal.
 
 ## Prérequis : 
 
