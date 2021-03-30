@@ -2,7 +2,7 @@
 
 ## Le code
 
-Crypterm est codé en JS et utilise les libraires node suivantes : [cryptr](https://github.com/MauriceButler/cryptr), [terminal-kit](https://github.com/cronvel/terminal-kit), [clipboardy](https://github.com/sindresorhus/clipboardy), [moment](https://momentjs.com), [node-fetch](https://github.com/node-fetch/node-fetch), [terminal-link](https://github.com/sindresorhus/terminal-link) ainsi que [FS](https://nodejs.org/api/fs.html) intégré dans NodeJS. Le fichier index.js est une sorte d'interface permettant de communiquer entre crypt.js et des informations que vous transmettez à Crypterm (donc le texte et les clés de chiffrement). Le fichier crypt.js permet lui de chiffrer, déchiffrer et convertir du texte, il agit comme une sorte de module.
+Crypterm est codé en JS et utilise les libraires node suivantes : [cryptr](https://github.com/MauriceButler/cryptr), [terminal-kit](https://github.com/cronvel/terminal-kit), [clipboardy](https://github.com/sindresorhus/clipboardy), [moment](https://momentjs.com), [node-fetch](https://github.com/node-fetch/node-fetch), ainsi que [FS](https://nodejs.org/api/fs.html) intégré dans NodeJS. Le fichier index.js est une sorte d'interface permettant de communiquer entre crypt.js et des informations que vous transmettez à Crypterm (donc le texte et les clés de chiffrement). Le fichier crypt.js permet lui de chiffrer, déchiffrer et convertir du texte, il agit comme une sorte de module.
 
 ## classic | aes-256-gcm-ct
 
